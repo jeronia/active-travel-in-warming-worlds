@@ -34,7 +34,7 @@ Run them in this order, from the repository root.
 | `user_id`, `trip_id` | Participant and trip identifiers |
 | `trip_in_mvv` | Whether the trip is within the MVV (Munich transport network) area |
 | `main_mode` | Main transport mode |
-| `started_at`, `finished_at` | Trip start and end time [state time zone] |
+| `started_at`, `finished_at` | Trip start and end time |
 | `location_start` | Start point, text containing `(longitude, latitude)` |
 | `merged_geometry` | Route geometry as hexadecimal WKB, WGS84 |
 | `length` | Trip length in metres |
@@ -49,7 +49,7 @@ Run them in this order, from the repository root.
 
 | Source | Use | Version |
 |---|---|---|
-| [Copernicus Climate Data Store](https://cds.climate.copernicus.eu/), ERA5-derived UTCI | Thermal exposure | [dataset version, download date] |
+| [Copernicus Climate Data Store](https://cds.climate.copernicus.eu/), ERA5-derived UTCI | Thermal exposure | Dataset version, Download date |
 | Copernicus Sentinel-2, bands B04 and B08 | NDVI | [S2B_MSIL2A_20220725T101559_N0510_R065_T32UPU_20240714T123150.SAFE, S2B_MSIL2A_20220725T101559_N0510_R065_T32UQU_20240714T123150.SAFE] |
 | OpenStreetMap, © OpenStreetMap contributors (ODbL) | Water bodies | October 2026 |
 
