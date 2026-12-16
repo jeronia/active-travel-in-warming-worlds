@@ -49,7 +49,7 @@ Run them in this order, from the repository root.
 
 | Source | Use | Version |
 |---|---|---|
-| [Copernicus Climate Data Store](https://cds.climate.copernicus.eu/), ERA5-derived UTCI | Thermal exposure | Dataset version, Download date |
+| [Copernicus Climate Data Store](https://cds.climate.copernicus.eu/), ERA5-derived UTCI | Thermal exposure | June-August 2022, June-August 2023 |
 | Copernicus Sentinel-2, bands B04 and B08 | NDVI | [S2B_MSIL2A_20220725T101559_N0510_R065_T32UPU_20240714T123150.SAFE, S2B_MSIL2A_20220725T101559_N0510_R065_T32UQU_20240714T123150.SAFE] |
 | OpenStreetMap, © OpenStreetMap contributors (ODbL) | Water bodies | October 2026 |
 
