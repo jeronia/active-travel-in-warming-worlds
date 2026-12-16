@@ -23,7 +23,7 @@ Run them in this order, from the repository root.
 | `3_panel_data.R` | Builds the person-day panel and adds participant characteristics | `analysis_dataset_green_blue.csv`, `mobility_survey.dta` | `person_day_panel.rds` |
 | `4_mediation_models.R` | Fits the models, predictions and counterfactuals | `person_day_panel.rds` | Model and result files (`.rds`) |
 | `5_model_evaluation.R` | Compares models (LOO, WAIC, Bayesian R², Pareto-k) | Fitted models | Diagnostics |
-| `6_tables_figures.R` | Produces tables and figures | Trip data and results | Table 1, figures |
+| `6_tables_figures.R` | Produces tables and figures | Trip data and results | Tables and figures |
 
 ## Input data
 
