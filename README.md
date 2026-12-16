@@ -2,13 +2,13 @@
 
 R code for the analysis in:
 
-> [Authors] ([Year]). [Article title]. *[Journal]*. [DOI]
+> Cubells, J. & Loder, A. (2027). Active Travel in Warming Worlds: Empirical evidence from Munich. 
 
 The study examines how thermal stress, measured with the Universal Thermal Climate Index (UTCI), relates to daily active travel (walking and cycling) in the Munich region during June to August of 2022 and 2023. It uses Bayesian mediation and moderated mediation models on a person-day panel.
 
 ## Data availability
 
-The mobility and survey data are **not included** in this repository. They are confidential and protected by data protection agreements. [State whether and how researchers can request access.]
+The mobility and survey data from the Mobilität.Leben Study are **not included** in this repository. They are confidential and protected by data protection agreements. 
 
 The code can be adapted to similar data with the structure described below.
 
@@ -38,9 +38,8 @@ Run them in this order, from the repository root.
 | `location_start` | Start point, text containing `(longitude, latitude)` |
 | `merged_geometry` | Route geometry as hexadecimal WKB, WGS84 |
 | `length` | Trip length in metres |
-| `purpose_next_stay` | Purpose of the following stay |
-| `total_time_walking`, `total_time_bike` | Time walking and cycling [units] |
-| `total_distance_walking`, `total_distance_bike` | Distance walking and cycling [units] |
+| `total_time_walking`, `total_time_bike` | Time walking and cycling [minutes] |
+| `total_distance_walking`, `total_distance_bike` | Distance walking and cycling [meters] |
 
 ### Survey (`mobility_survey.dta`), one row or more per participant
 
@@ -51,24 +50,12 @@ Run them in this order, from the repository root.
 | Source | Use | Version |
 |---|---|---|
 | [Copernicus Climate Data Store](https://cds.climate.copernicus.eu/), ERA5-derived UTCI | Thermal exposure | [dataset version, download date] |
-| Copernicus Sentinel-2, bands B04 and B08 | NDVI | [scene IDs, acquisition dates] |
-| OpenStreetMap, © OpenStreetMap contributors (ODbL) | Water bodies | [download date] |
-
-## Main methodological choices
-
-- **Trips:** 2 to 120 minutes; airplane and boat trips excluded.
-- **Participants:** at least 30 days with recorded trips and at least 3 heat days (UTCI of 32 °C or more) within their observation window.
-- **Thermal categories:** no stress, moderate heat stress (from 26 °C) and strong heat stress (from 32 °C, including higher categories).
-- **Active modes:** walking, bicycle, e-bike and bike sharing.
-- **Green exposure:** NDVI within a 20 m route buffer [state the threshold and definition of `prop_green_05`].
-- **Blue exposure:** proportion of route length within 20 m of water.
-- **Cool-hour adaptation:** share of a day's trips starting before 10:00 or from 18:00, centred on each participant's mean.
-- **Moderators:** gender, age group and household income.
-- **Estimation:** `brms` with `cmdstanr`, 4 chains of 2,000 iterations (1,000 warm-up) [state priors and seed].
+| Copernicus Sentinel-2, bands B04 and B08 | NDVI | [S2B_MSIL2A_20220725T101559_N0510_R065_T32UPU_20240714T123150.SAFE, S2B_MSIL2A_20220725T101559_N0510_R065_T32UQU_20240714T123150.SAFE] |
+| OpenStreetMap, © OpenStreetMap contributors (ODbL) | Water bodies | October 2026 |
 
 ## Requirements
 
-R [version] and CmdStan [version], with these packages:
+R 4.5.0 and CmdStan 0.9.0.9002, with these packages:
 
 ```r
 install.packages(c(
@@ -84,6 +71,6 @@ cmdstanr::install_cmdstan()
 
 ## Licence and contact
 
-Code released under the [licence name] licence (see `LICENSE`).
+If you use this code or build upon it, please cite our paper: (citation to be added upon publication)
 
-Contact: [name, affiliation, email]
+Contact: Jerònia Cubells, Technical University of Munich, jeronia.cubells@tum.de
