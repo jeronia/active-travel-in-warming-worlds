@@ -9,6 +9,8 @@
 # UTCI data:
 # Thermal comfort indices derived from ERA5 reanalysis 
 # (Copernicus Climate Data Store: https://cds.climate.copernicus.eu/)
+#
+# Output: analysis_dataset.csv
 # ============================================================
 
 library(dplyr)
