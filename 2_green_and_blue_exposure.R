@@ -7,7 +7,7 @@
 # - Sentinel-2 imagery (Copernicus)
 # - OpenStreetMap water bodies
 #
-#Output: analysis_dataset_green_blue.csv
+# Output: analysis_dataset_green_blue.csv
 # ============================================================
 
 library(readr)
