@@ -151,7 +151,7 @@ trips <- trips %>%
     )
   )
 
-# utci_max: highest UTCI at any trip departure on each date,
+# utci_max: highest UTCI on each date,
 # across all participants and grid cells
 daily_trip_utci <- trips %>%
   filter(!is.na(utci_c)) %>%
@@ -163,7 +163,7 @@ trips <- trips %>%
 
 # ------------------------------------------------------------------
 # Participant eligibility
-# At least 30 days with recorded trips, and at least 3 heat days
+# At least 30 days with recorded trips, and at least 3 hot days
 # (utci_max >= 32) between the first and last recorded day
 # ------------------------------------------------------------------
 
