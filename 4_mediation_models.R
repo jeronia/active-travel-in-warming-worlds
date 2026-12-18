@@ -2,9 +2,12 @@
 # Active Travel in Warming Worlds
 # Bayesian mediation models
 #
-# Person-day outcomes:
-# 1. Daily active travel frequency
-# 2. Daily active travel duration
+# Outcomes:
+# - Model 1: Mediation model for AT frequency
+# - Model 2: Mediation model for AT duration
+# - Model 3: Mediation model for AT frequency with moderators
+# - Model 4: Mediation model for AT duration with moderators
+# - 1-Sd Counterfactual analysis
 # ============================================================
 
 library(dplyr)
