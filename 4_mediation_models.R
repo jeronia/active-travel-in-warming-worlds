@@ -132,6 +132,7 @@ bf_distance <- bf(
 # ------------------------------------------------------------------
 # Model 1: Daily active travel frequency
 # ------------------------------------------------------------------
+set.seed(1234)
 
 model_frequency <- brm(
   bf_green +
