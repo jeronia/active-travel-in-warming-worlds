@@ -2,7 +2,7 @@
 
 R code for the analysis in:
 
-> Cubells, J. & Loder, A. (2027). Active Travel in Warming Worlds: Empirical evidence from Munich. 
+> Active Travel in Warming Worlds: Empirical evidence from Munich. 
 
 The study examines how thermal stress, measured with the Universal Thermal Climate Index (UTCI), relates to daily active travel (walking and cycling) in the Munich region during June to August of 2022 and 2023. It uses Bayesian mediation and moderated mediation models on a person-day panel.
 
@@ -72,5 +72,3 @@ cmdstanr::install_cmdstan()
 ## Licence and contact
 
 If you use this code or build upon it, please cite our paper: (citation to be added upon publication)
-
-Contact: Jerònia Cubells, Technical University of Munich, jeronia.cubells@tum.de
